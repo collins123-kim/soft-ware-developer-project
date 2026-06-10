@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(243 229 216);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.all-content{
+    background-color: rgb(225, 225, 225);
+    width: 30%;
+    padding: 10px;
+    height: 90%;
+    border-radius: 5px;
+}
+.preparetion{
+    background-color: rgb(251, 212, 236);
+    /* width: 220px;
+    height: 70px;
+    padding-bottom: 5px;
+    margin-top: 20px; */
+}
+
+.preparetion ul span{
+    font-weight: bolder;
+}
+.instrution ol span{
+    font-weight: bolder;
+}
+
+.flex-container .flex-1{
+    display: flex;
+    gap: 80px;
+}
+.flex-container .flex-2{
+    display: flex;
+    gap: 110px;
+}
+.flex-container .flex-3{
+    display: flex;
+    gap: 90px;
+}
+
+.flex-container .flex-4{
+    display: flex;
+    gap: 120px;
+}
